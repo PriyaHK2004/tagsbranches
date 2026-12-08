@@ -1,0 +1,3 @@
+Welcome to Git.
+I am learning Git branches and tags.
+This is my first Git project.
